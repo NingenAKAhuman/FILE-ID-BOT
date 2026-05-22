@@ -6,7 +6,7 @@ const express = require("express");
 const bot = new Telegraf(process.env.BOT_TOKEN);
 
 bot.start((ctx) => {
-  ctx.reply("Send me anything you hentai hooman, I will give you it's File id.");
+  ctx.reply("Send me anything you hentai hooman, I will give you its File id.");
 });
 
 bot.on("message", async (ctx) => {
